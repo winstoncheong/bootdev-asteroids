@@ -32,7 +32,7 @@ def main():
     while True:
         log_state()
         for asteroid in asteroids:
-            if asteroid.collides_with(player):
+            if player.collides_with(asteroid):
                 log_event("player_hit")
                 print('Game over!')
                 sys.exit()
