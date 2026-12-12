@@ -1,6 +1,6 @@
 import pygame
 
-from constants import SCREEN_WIDTH, SCREEN_HEIGHT
+from constants import SCREEN_HEIGHT, SCREEN_WIDTH
 
 
 def wrapped_delta(start: pygame.Vector2, end: pygame.Vector2) -> pygame.Vector2:
